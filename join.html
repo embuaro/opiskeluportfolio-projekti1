@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet" type="text/css" media="screen">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+
+    <title>Yhdistyksen jäseneksi</title>
+
+</head>
+
+<body>
+<div id="wrapper">
+<div id="header" >
+   
+
+    <div id="nav1">
+    <ul>
+    <li><a href="index.html">Etusivu</a></li>
+    <li><a href="activities.html">Toiminta</a></li>
+    <li><a href="contact.html">Yhteystiedot</a></li>
+    <li><a href="join.html">Jäseneksi</a></li>
+    <li><a href="gallery.html">Galleria</a></li>
+    </ul>    
+    </div>
+    <h1>Tottijärven vanhempainyhdistys ry</h1>
+</div>
+
+<div id="content">
+<audio controls>
+    <source src="aani.mp3" type="audio/mpeg">
+    Selaimesi ei tue audio elementtiä.
+</audio>
+
+<h2>Yhteydenotto</h2>
+<div id="forms">
+<p>Jos haluat liittyä mukaan tai jättää meille viestin, se onnistuu tällä lomakkeella. Otamme sinuun yhteyttä toivomallasi tavalla mahdollisimman pian. </p>
+
+<form method="post" action="mailto:sahkoposti@osoite.fi">
+    <fieldset id="fieldset">
+        <legend>Jätä yhteystietosi, niin otamme sinuun yhteyttä</legend>
+        <label for="name">Nimi:</label><input type="text" id="name" value="*pakollinen kenttä" size="80" required> <br><br>
+        <label for="email">Email:</label> <input type="text" id="email" value="" size="80"> <br><br>
+        <label for="number">Puhelinnumero:</label><input type="text" id="number" value="" size="80"> <br><br>
+    </fieldset>
+    <br><br>
+   
+        Lapseni on: <br><br>
+    <div id="input1">
+        <label for="valintaruutu">Päiväkodissa</label><input type="radio" id="valintaruutu" name="hoitopaikka"><br><br>
+        <label for="valintaruutu2">Peruskoulussa</label><input type="radio" id="valintaruutu2" name="hoitopaikka"><br><br>
+        <label for="valintaruutu3">Molemmissa</label><input type="radio" id="valintaruutu3" name="hoitopaikka" checked="checked"><br><br>
+    </div>    
+    <br><br>
+    <div id="input2">  
+        Haluan, että minuun otetaan yhteyttä: <br><br>
+        <select>
+            <option>soittamalla</option>
+            <option>sähköpostitse</option>
+        </select><br><br>
+    </div> 
+    <br><br>
+    <div id="input3">
+        Lisätietoa/viesti vanhempainyhdistykselle:<br><br>
+        <textarea id="palaute" name="palaute" cols="115" rows="10"></textarea>
+        <br><br>
+    </div>
+
+        <button type="submit" value="Lähetä" name="lahetys"><img src="Kuvat/nappi.png" alt="LÄHETÄ">
+        </button>
+        <br><br>
+    <div id="input4">  
+        <label for="tyhjenna">Tyhjennä:</label><input type="reset" id="tyhjenna" value="Reset">
+    </div>  
+    </form>
+</div>
+
+<div id="linkki1"><a href="index.html">Paluu etusivulle</a></div>
+</div>
+</div>
+<div id="footer">
+    &copy; Tottijärven vanhempainyhdistys ry
+</div>
+
+</body>
+</html>
